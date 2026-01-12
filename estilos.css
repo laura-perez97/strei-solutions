@@ -1,0 +1,457 @@
+ /*Estilos generales*/
+            
+            body {
+                font-family: 'Merriweather', serif;
+                padding: 0;
+                margin: 0;
+                /*background-color: #d7fafc69;*/
+                background-image: url('imagenes/fondostrei1.jpg'); /* ruta de tu imagen */
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            }
+            body::before {
+                content: "";
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: #d7fafcf1; /* blanco translúcido */
+                z-index: -1;
+            }
+            
+            nav {
+                width: 99%;
+                margin: 15px auto; /*para que se vea centrado*/
+                background-color: #012a58;
+                box-shadow: 0 0 5px #0044ff; /*sombra de la barra de navegacion*/
+                display: flex;
+                justify-content: space-around;
+                padding: 1rem 0; /*son medidas para expresar tamaños,las cuales son em, rem, %, px, 1em = 2rem,1rem=16px, los em es el padre de todas las medidas */
+                position: sticky; /*sticky hace que la barra de navegacion se mantenga siempre visible en la pagina asi bajemos hasta el pie de pagina*/
+                top: 0;
+                border-radius: 30px;
+            }
+            nav a {
+                color: #ffffff;
+                text-decoration: none;
+                font-family:'Merriweather', serif;
+                transition: transform, 0.3s;    /*para que al pasar el mouse se vea un efecto de transformacion*/
+                padding: 8px 16px;
+            }
+            nav a:hover {
+                background-color: #002e63;
+                color: #00bcd4;
+                transform: scale(1.2); /*para que al pasar el mouse se agrande un poco*/
+                border: 1px solid #00bcd4; /*para que se vea un borde al pasar el mouse*/
+                border-radius: 30px;
+            }
+            h1 {
+                font-family: 'Merriweather', serif;
+                color: #000000;
+                text-shadow: 0 0 5px rgb(230, 122, 0);
+                font-size: 4.2em;
+                font-style:oblique; /*oblique es para que se vea en cursiva*/
+                
+            }
+            h2{
+                max-width: 90%;
+                font-family: 'Merriweather', serif;
+                display: flex;
+                align-items: center;
+                justify-content: center; /*para que se vea centrado*/
+                text-align: center;
+                font-size: 2.5em;
+                color: #000000;
+                text-decoration: underline;
+                margin: 2em auto; /*para que se vea centrado*/
+               
+            }
+            h3 {
+                font-family: 'Merriweather', serif;
+                text-align: center;
+                color: #000000;
+                margin: auto;
+                font-size: 2em;
+                
+            }
+            .info_bienvenida {
+                margin: 3em auto; /*para que se vea centrado*/
+                max-width: 90%; /*para que no ocupe todo el ancho de la pantalla*/
+                text-align: center;
+            }
+            header {
+                width: 90%;
+                margin: auto;/*para que se vea centrado*/
+                display: flex;
+                flex-direction: column;/*para ponerlo en forma de columnas*/
+                align-items: center;/*para centrarlo*/
+                padding: 32px;
+                background: linear-gradient(to bottom, #c4f7fd, #71ecfc, #00a2b8);/* para hacer un degradado: debe llevar 3 opciones, 1-para la posicion, 2 el primer color,3 el otro color*/
+                border-radius: 15px; /*para que se vea con bordes redondeados*/
+                box-shadow: 0 0 10px rgba(0, 9, 10, 0.1); /*para que se vea una sombra*/
+                
+            }
+            .logo {
+                display: flex;
+                gap: 1rem;/*es todo lo que va a ocupar lo que halla en esta clase*/
+            }
+            .logo img {
+                width: 200px;
+            }
+            .descripcion_strei-solutions p {
+                text-align: center;
+                font-family: 'Merriweather', serif;
+                font-size: 1.3em;
+                line-height: 2.6;   /*line-height es para el espacio entre lineas, 1.6 es 1.6 veces el tamaño de la fuente*/
+                max-width: 100%;
+                color: #000000;
+            }
+            
+            .separator {
+                height: 4px;
+                background: linear-gradient(to right, #00bcd4, #0077cc);
+                margin: 3em auto;
+                width: 95%;
+            }
+
+            /*Carrusel*/
+            #carrusel {
+            width: 100%;
+            height: auto; /*altura del carrusel*/
+            max-width: 60%;
+            margin: auto;
+            overflow: hidden;
+            border: 1px solid #000000;
+            border-radius: 15px;
+            box-shadow: 0 0 7px rgb(0, 0, 0);
+            position: relative;
+            z-index: -1;
+            background: linear-gradient(to bottom, #c4f7fd, #71ecfc, #00a2b8);
+            border-radius: 15px;
+            }
+
+            .carrusel-track {
+            display: flex;
+            width: 100%;
+            animation: slide 28s infinite;
+            }
+
+            .carrusel-track img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /*para que la imagen se ajuste al contenedor sin deformarse*/
+            flex: 0 0 100%;
+            display: block;
+            }
+
+            @keyframes slide {
+            0%, 10% { transform: translateX(0); }
+            14%, 24% { transform: translateX(-100%); }
+            28%, 38% { transform: translateX(-200%); }
+            42%, 52% { transform: translateX(-300%); }
+            56%, 66% { transform: translateX(-400%); }
+            70%, 80% { transform: translateX(-500%); }
+            84%, 94% { transform: translateX(-600%); }
+            98%, 100% { transform: translateX(0); }
+            }
+            
+            /*Estilos para la sección Conocenos*/
+            #conocenos {
+                width: 90%;
+                margin: auto;
+            }
+            #conocenos p {
+                font-family: 'Merriweather', serif;
+                font-size: 1.2em;
+                text-align: justify;
+                color: #000000;
+            }
+
+            .contenedor-conocenos {
+                margin: auto;
+                width: 80%;
+                display: flex;
+                flex-wrap: wrap; /* permite que bajen a otra línea si no caben */
+                gap: 2em; /* separación entre columnas*/ 
+                justify-content: center; /* centra horizontalmente */
+                
+            }
+
+            .conocenos {
+                flex: 1 1 300px; /* permite que crezcan o se achiquen */
+                max-width: 500px;
+                height: auto;
+                padding: 2em;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 15px;
+                background: linear-gradient(to bottom, #c4f7fd56, #71ecfc56, #00a3b854);
+            }
+            .cconocenos {
+                margin: 2em auto;
+                text-align: center;
+                max-width: 75%;
+                height: auto;
+                padding: 2em;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 15px; 
+                background: linear-gradient(to bottom, #c4f7fd56, #71ecfc56, #00a3b854);
+            }
+            /* Icono personalizado para los elementos de lista de contacto */
+            ol li {
+                list-style: none; /* Elimina los puntos de la lista */
+                padding-left: 32px;
+                background: url('imagenes/icon_contacto.png') no-repeat left center;
+                background-size: 24px 24px;
+                min-height: 28px;
+                margin-bottom: 10px;
+                display: flex;
+                align-items: center;
+            }
+             /* Estilos para tablas */
+            .tabla-horarios {
+                margin-top: 20px;
+                border-collapse: collapse;
+                width: 60%;
+                background-color: #ddfcfd;
+                border: 1px solid #00a2b8;
+            }
+            .tabla-servicios {
+                margin: auto;
+                border-collapse: collapse;
+                width: 70%;
+                background-color: #ddfcfd;
+                border: 1px solid #00a2b8;
+            }
+
+            .tabla-horarios thead, .tabla-servicios thead {
+                background-color: #002c5e;
+                color: white;
+            }
+
+            .tabla-horarios th,
+            .tabla-horarios td, .tabla-servicios th,
+            .tabla-servicios td {
+                padding: 10px;
+                text-align: center;
+            }
+           
+            .tabla-servicios tbody tr:hover, .tabla-horarios tbody tr:hover {
+                background-color: #d7f8fc;
+                transition: background-color 0.3s ease;
+            }
+            
+            /*formularios*/
+            form {
+                background: linear-gradient(to bottom, #c4f7fd57, #71ecfc54, #00a3b856);
+                padding: 2em;
+                margin: 2em auto;
+                width: 80%;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 15px;
+            }
+            
+            form input, form textarea {
+                display: block;
+                width: 100%;
+                padding: 0.5em;
+                margin-top: 0.5em;
+                margin-bottom: 1em;
+                background-color: #ddfcfd;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+            form input[type="radio"] {
+                display: inline-block; /* para que se vea en linea */
+                vertical-align: baseline; 
+
+                width: auto; /* para que los radios no ocupen todo el ancho */
+                margin-right: 10px; /* espacio entre el radio y la etiqueta */
+            }
+            .label_formulario {
+                display: block; 
+                margin-bottom: 0.5em;
+                font-weight: bold;
+            }
+            form h3 {
+                font-size: 1.5em;
+                margin-bottom: 1em;
+            }
+            form button{
+                background-color: #0077cc;
+                color: white;
+                padding: 0.7em 1.5em;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            form button:hover {
+                background-color: #005fa3;
+            }
+            /* Estilos para los artículos del blog */
+            #blog {
+                width: 90%;
+                margin: auto;
+                padding: em 0;
+            }
+
+            #blog h2 {
+                text-align: center;
+                font-size: 2.5em;
+                color: #000000;
+                text-decoration: underline;
+                margin-bottom: 1em;
+            }
+
+            #blog article {
+                background: #ddfcfd;
+                padding: 1.5em;
+                margin: 2em auto;
+                border-radius: 15px;
+                box-shadow: 0 0 10px rgba(0, 42, 84, 0.3);
+                max-width: 800px;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            #blog article:hover {
+                transform: scale(1.02);
+                box-shadow: 0 0 15px rgba(0, 42, 84, 0.4);
+            }
+
+            #blog article h3 {
+                font-size: 1.8em;
+                color: #001b3a;
+                margin-bottom: 0.5em;
+                text-align: center;
+            }
+
+            #blog article p {
+                font-size: 1.1em;
+                line-height: 1.8;
+                color: #000000;
+                text-align: justify;
+            }
+            .social-icons img {
+                width: 24px;
+                margin: 0 5px;
+                transition: transform, 0.3s;
+            }
+            .social-icons img:hover {
+                transform: scale(1.2);
+            }
+            .productos:hover, .conocenos:hover, article:hover, .cconocenos:hover {
+                /* Efecto de hover para agrandar y sombra */
+                transform: scale(1.02);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+                
+            }
+            
+            /* Estilos para la sección de productos */
+            .contenedor-productos {
+                margin: auto;
+                width: 80%;
+                display: flex;
+                flex-wrap: wrap; /* permite que bajen a otra línea si no caben */
+                gap: 2em; /* separación entre columnas*/ 
+                justify-content: center; /* centra horizontalmente */
+                
+            }
+            .productos p {
+                margin-top: 40px;
+                margin-left: 40px;
+                text-align: left;
+                font-family: 'Merriweather', serif;
+                font-size: 1.3em;
+                line-height: 1.6;   /*line-height es para el espacio entre lineas, 1.6 es 1.6 veces el tamaño de la fuente*/
+                max-width: 100%;
+                font-weight: bold;
+                color: rgb(0, 77, 192);
+                
+            }
+
+            .productos {
+                flex: 1 1 300px; /* permite que crezcan o se achiquen */
+                max-width: 500px;
+                height: auto;
+                padding: 2em;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 15px;
+                background: linear-gradient(to bottom, #c4f7fd56, #71ecfc56, #00a3b854);
+                
+            }
+            .img_productos {
+                margin: 2em auto 0; /*para que se vea centrado*/
+                width: 300px;
+                height: 200px;
+            }
+            .img_productos img {
+                width: 100%;
+                height: auto;
+            }
+           .boton-comprar {
+            background-color: #012a58;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            font-size: 1em;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+            width: 30%;
+            
+            }
+
+            .boton-comprar:hover {
+            background-color: #0077cc;
+            transform: scale(1.05);
+            }
+
+            /* Estilo para el video*/
+            #video {
+                text-align: center;
+            }
+
+            #video iframe {
+                width: 100%;
+                max-width: 560px;
+                height: 315px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0, 42, 84, 0.4);
+            }
+            /*Estilos para el pie de pagina*/
+            footer {
+                width: 95%;
+                margin: 15px auto; /*para que se vea centrado*/
+                background-color: #012a58;
+                box-shadow: 0 0 5px #0044ff; /*sombra de la barra de navegacion*/
+                border-radius: 30px;
+                color: #f1f1f1;
+                text-align: center;
+                padding: 2em;
+                font-size: 0.9em;
+            }
+            footer h3 {
+                color: #ffffff;
+                margin-bottom: 1em;
+            }
+            
+
+            @media (max-width: 600px) { /* Media query para pantallas pequeñas */
+            body {
+                font-size: 0.9em; /* Reduce el tamaño de fuente en pantallas pequeñas */
+            }
+            h1 {
+                font-size: 2.5em;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+            .logo {
+                flex-direction: column;
+                align-items: center;
+            }
+            }
